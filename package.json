@@ -1,0 +1,37 @@
+{
+  "name": "rescraper",
+  "version": "1.0.0",
+  "description": "Automated real estate listing scraper with lead scoring",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dry-run": "tsx src/index.ts --dry-run",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "cd web && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:web\"",
+    "build:web": "cd web && npm run build",
+    "serve": "NODE_ENV=production tsx server/index.ts"
+  },
+  "dependencies": {
+    "@browserbasehq/sdk": "^2.0.0",
+    "cors": "^2.8.5",
+    "csv-stringify": "^6.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "p-limit": "^6.1.0",
+    "p-queue": "^8.0.1",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "playwright-core": "^1.48.0",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/yargs": "^17.0.33",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
